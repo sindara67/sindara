@@ -1,0 +1,23 @@
+<!-- public/__forms.html — exists only for Netlify's build-time form detection. Never shown to users. -->
+<!DOCTYPE html>
+<html>
+  <body>
+    <form name="contacto" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contacto" />
+      <input type="text" name="nombre" />
+      <input type="email" name="email" />
+      <input type="tel" name="telefono" />
+      <textarea name="mensaje"></textarea>
+      <input name="bot-field" />
+    </form>
+    <form name="trabaja-con-nosotros" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="trabaja-con-nosotros" />
+      <input type="text" name="nombre" />
+      <input type="email" name="email" />
+      <input type="tel" name="telefono" />
+      <input type="text" name="puesto" />
+      <textarea name="experiencia"></textarea>
+      <input name="bot-field" />
+    </form>
+  </body>
+</html>
